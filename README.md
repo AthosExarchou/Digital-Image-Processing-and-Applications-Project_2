@@ -1,7 +1,7 @@
 # Digital Image Processing and Applications Project_2
 
 ## Overview
-Developed as a project for the **Digital Image Processing and Applications** course at [Harokopio University of Athens – Dept. of Informatics and Telematics](https://www.dit.hua.gr), this project focuses on advanced topics in **image processing, compression, and feature extraction**.
+Developed as a project for the **Digital Image Processing and Applications** course at [Harokopio University of Athens – Dept. of Informatics and Telematics](https://dit.hua.gr), this project focuses on advanced topics in **image processing, compression, and feature extraction**.
 It is divided into four exercises, each tackling a different aspect of computer vision and multimedia systems, including edge detection, lossless compression, image classification, and content-based image retrieval (CBIR).
 
 All implementations are done in Python using libraries such as NumPy, OpenCV, scikit-image, and scikit-learn.
